@@ -1,1 +1,1 @@
-origin.vpp - диаграммыъ
+origin.vpp - диаграммы
